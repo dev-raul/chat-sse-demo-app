@@ -1,7 +1,7 @@
 # chat-sse-demo-app
 
 App React Native (CLI puro, **sem Expo**) que conversa com o
-[chat-sse-gateway](../chat-sse-gateway) e recebe as mensagens por
+[chat-sse-gateway](https://github.com/dev-raul/chat-sse-gateway) e recebe as mensagens por
 **Server-Sent Events**.
 
 ## Como rodar
